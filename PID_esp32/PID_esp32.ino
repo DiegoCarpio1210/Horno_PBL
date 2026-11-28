@@ -27,7 +27,7 @@ constexpr uint8_t PIN_SO = 19;
 constexpr uint8_t PIN_CS = 5;
 constexpr uint8_t PIN_CLK = 22;
 constexpr uint8_t PIN_CONTROL = 18;
-constexpr float HYSTERESIS_C = 2.0f;
+constexpr float HYSTERESIS_C = 1.5f;
 
 bool heatingAllowed = true;
 
